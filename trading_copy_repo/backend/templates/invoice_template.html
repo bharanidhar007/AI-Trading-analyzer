@@ -1,0 +1,11 @@
+
+<!doctype html>
+<html>
+  <head><meta charset="utf-8"><title>Invoice</title></head>
+  <body>
+    <h1>Invoice #{{ invoice.id }}</h1>
+    <p>User: {{ invoice.user.username }} ({{ invoice.user.email }})</p>
+    <p>Amount: {{ invoice.amount }} {{ invoice.currency }}</p>
+    <p>Date: {{ invoice.created_at }}</p>
+  </body>
+</html>

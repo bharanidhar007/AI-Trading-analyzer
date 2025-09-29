@@ -1,0 +1,20 @@
+Django>=4.2
+djangorestframework
+celery
+redis
+stripe
+weasyprint
+
+# AI & TA libraries (may require system dependencies)
+ta-lib
+prophet
+pandas
+numpy
+
+pytest
+pytest-django
+pandas
+numpy
+
+paypalrestsdk
+flutterwave-python
